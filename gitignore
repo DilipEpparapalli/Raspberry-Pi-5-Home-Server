@@ -1,0 +1,60 @@
+# ============================
+# Obsidian
+# ============================
+# Obsidian stores per-vault settings, workspace layout, and plugin
+# data in this folder. It's personal/local config, not project content.
+.obsidian/
+
+# Obsidian's local trash for deleted notes (not needed in git history)
+.trash/
+
+# ============================
+# Secrets & environment files
+# ============================
+# Anything that could hold API keys, passwords, or tokens.
+# Keep a checked-in `.env.example` with placeholder values instead.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+# ============================
+# OS junk
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Editor / IDE
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================
+# Python
+# ============================
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ============================
+# Logs & runtime data
+# ============================
+*.log
+logs/
+
+# ============================
+# Docker
+# ============================
+# Bind-mounted volume data shouldn't be tracked in the repo itself —
+# only the docker-compose.yml and configs that define it.
+volumes/
+data/
